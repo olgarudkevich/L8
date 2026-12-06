@@ -1,4 +1,6 @@
 # Завдання 1
+
+<img width="974" height="49" alt="image" src="https://github.com/user-attachments/assets/54c4b859-0572-45ba-aaf8-ae501168666e" />
  
 ## Алгоритм програми
 Програма створює динамічний одновимірний масив цілих чисел за допомогою оператора new, заповнює його випадковими числами та виводить елементи у dataGridView1. Під час проходу по масиву підраховується кількість від'ємних елементів (arr[i] < 0), результат виводиться у вікні MessageBox, після чого виділена пам'ять звільняється оператором delete[].
@@ -42,9 +44,12 @@ private: System::Void button1_Click(System::Object^ sender, System::EventArgs^ e
     delete[] arr;
 }
 ```
- 
+ <img width="974" height="557" alt="image" src="https://github.com/user-attachments/assets/9b36605d-8d04-4a13-b24a-3b5671a6f3f8" />
+
 # Завдання 2
- 
+
+ <img width="974" height="58" alt="image" src="https://github.com/user-attachments/assets/c246414d-fac9-4e34-86fd-1a5a78393e68" />
+
 ## Алгоритм програми
 Програма створює динамічний двовимірний масив цілих чисел (int**), заповнює його випадковими значеннями та виводить матрицю у dataGridView2. Під час перебору всіх елементів підраховується кількість від'ємних чисел (arr[i][j] < 0), знайдені від'ємні значення з їхніми позиціями виводяться у listBox2, загальна кількість — у MessageBox, а виділена пам'ять послідовно звільняється через delete[].
 ## Код
@@ -94,4 +99,5 @@ private: System::Void button2_Click(System::Object^ sender, System::EventArgs^ e
     delete[] arr;
 }
 ```
- 
+ <img width="974" height="591" alt="image" src="https://github.com/user-attachments/assets/5c8da52c-a3ef-4d08-8157-280cf501af08" />
+
